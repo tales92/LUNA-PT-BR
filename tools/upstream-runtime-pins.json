@@ -2,7 +2,7 @@
   "neutrino": {
     "url": "https://github.com/ps2max32/neutrino.git",
     "ref": "master",
-    "commit": "a883614271a182b9521f08960563122b516e2a77"
+    "commit": "c8e89a4acf545267b8abdaaa88634edc5141846e"
   },
   "opl": {
     "url": "https://github.com/ps2homebrew/Open-PS2-Loader.git",
